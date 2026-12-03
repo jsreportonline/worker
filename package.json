@@ -1,6 +1,6 @@
 {
   "name": "worker",
-  "version": "1.0.0",
+  "version": "4.15.0",
   "description": "<!-- [![Build Status](https://travis-ci.org/jsreport/jsreport-worker.png?branch=master)](https://travis-ci.org/jsreport/jsreport-worker) -->",
   "main": "index.js",
   "scripts": {

@@ -1,4 +1,4 @@
-FROM jsreport/worker:4.15.0
+FROM jsreport/worker:4.16.0
 USER root
 
 # install extra fonts
